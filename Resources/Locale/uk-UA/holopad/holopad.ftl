@@ -36,7 +36,7 @@ holopad-window-flavor-left = ⚠ Не ставайте на голопад, ко
 holopad-window-flavor-right = v3.0.9
 
 # Holograms
-holopad-hologram-name = Голограма ($name)
+holopad-hologram-name = hologram of {THE($name)}
 
 # Holopad actions
 holopad-activate-projector-verb = Увімкнути проєктор для голопаду

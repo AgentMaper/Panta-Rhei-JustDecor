@@ -15,13 +15,7 @@ lobby-state-song-no-song-text = Не грає жодної пісні.
 lobby-state-song-unknown-title = [color=dimgray]Невідома назва[/color]
 lobby-state-song-unknown-artist = [color=dimgray]Невідомий виконавець[/color]
 lobby-state-playtime-comment-normal =
-    Ви провели {$hours} {$hours ->
-    [1]годину
-    [2]години
-    [3]години
-    [4]години
-    *[other]годин
-    } у грі сьогодні. Не забувайте робити перерви!
+    Не забувайте вийти, потрогати траву та напитися води!
 lobby-state-playtime-comment-concerning = Ви граєте вже {$hours} годин сьогодні. Будь ласка, зробіть перерву.
 lobby-state-playtime-comment-grasstouchless = {$hours} годин. Може, варто вийти з гри і трохи відпочити?
 lobby-state-playtime-comment-selfdestructive = {$hours} годин. Серйозно?

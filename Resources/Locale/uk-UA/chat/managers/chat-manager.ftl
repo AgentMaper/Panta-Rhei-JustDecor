@@ -1,6 +1,6 @@
 ### UI
 
-chat-manager-max-message-length = Ваше повідомлення перевищує ліміт у {$limit} символів
+chat-manager-max-message-length = Ваше повідомлення перевищує ліміт у {$maxMessageLength} символів
 chat-manager-ooc-chat-enabled-message = Чат ООС було увімкнено.
 chat-manager-ooc-chat-disabled-message = Чат ООС було вимкнено.
 chat-manager-looc-chat-enabled-message = Чат ЛООС було увімкнено.
@@ -22,11 +22,12 @@ chat-manager-server-wrap-message = [bold]{$message}[/bold]
 chat-manager-sender-announcement = Центральне Командування
 chat-manager-sender-announcement-wrap-message = [font size=14][bold]{$sender} оголошення:[/font][font size=12]
                                                 {$message}[/bold][/font]
-chat-manager-entity-say-wrap-message = [BubbleHeader][bold][Name]{$entityName}[/Name][/bold][/BubbleHeader] {$verb}, [font={$fontType} size={$fontSize}]“[BubbleContent]{$message}[/BubbleContent]”[/font]
-chat-manager-entity-say-bold-wrap-message = [BubbleHeader][bold][Name]{$entityName}[/Name][/bold][/BubbleHeader] {$verb}, [font={$fontType} size={$fontSize}]“[BubbleContent][bold]{$message}[/bold][/BubbleContent]”[/font]
+# Floofstation - add color tag and other misc language features. Also, $color has been changed to $textColor.
+chat-manager-entity-say-wrap-message = [BubbleHeader][bold][Name]{$entityName}[/Name][/bold][/BubbleHeader]{chat-manager-language-hint} {$verb} [font={$fontType} size={$fontSize}]“[BubbleContent][color={$textColor}]{$message}[/color][/BubbleContent]”[/font]
+chat-manager-entity-say-bold-wrap-message = [BubbleHeader][bold][Name]{$entityName}[/Name][/bold][/BubbleHeader]{chat-manager-language-hint} {$verb} [font={$fontType} size={$fontSize}]“[BubbleContent][bold][color={$textColor}]{$message}[/color][/bold][/BubbleContent]”[/font]
 
-chat-manager-entity-whisper-wrap-message = [font size=11][italic][BubbleHeader][Name]{$entityName}[/Name][/BubbleHeader] шепоче,“[BubbleContent]{$message}[/BubbleContent]”[/italic][/font]
-chat-manager-entity-whisper-unknown-wrap-message = [font size=11][italic][BubbleHeader]Хтось[/BubbleHeader] шепоче, “[BubbleContent]{$message}[/BubbleContent]“[/italic][/font]
+chat-manager-entity-whisper-wrap-message = [font size=11][italic][BubbleHeader][Name]{$entityName}[/Name][/BubbleHeader]{chat-manager-language-hint} шепоче, “[BubbleContent][color={$textColor}]{$message}[/color][/BubbleContent]”[/italic][/font]
+chat-manager-entity-whisper-unknown-wrap-message = [font size=11][italic][BubbleHeader]Хтось[/BubbleHeader]{chat-manager-language-hint} шепоче “[BubbleContent][color={$textColor}]{$message}[/color][/BubbleContent]”[/italic][/font]
 
 # THE() is not used here because the entity and its name can technically be disconnected if a nameOverride is passed...
 chat-manager-entity-me-wrap-message = [italic]{ PROPER($entity) ->

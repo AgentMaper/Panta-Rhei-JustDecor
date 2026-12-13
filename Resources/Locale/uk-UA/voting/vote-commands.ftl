@@ -12,8 +12,8 @@ cmd-createvote-arg-vote-type = <vote type>
 
 cmd-customvote-desc = Створити своє голосування
 cmd-customvote-help = Використовуйте: customvote <title> <option1> <option2> [option3...]
-cmd-customvote-on-finished-tie = Голосування «{$title}» завершено: нічия між {$ties}!
-cmd-customvote-on-finished-win = Голосування «{$title}» завершено: перемагає {$winner}!
+cmd-customvote-on-finished-tie = Нічія між {$ties}!
+cmd-customvote-on-finished-win = {$winner} виграє!
 cmd-customvote-arg-title = <title>
 cmd-customvote-arg-option-n = <option{ $n }>
 

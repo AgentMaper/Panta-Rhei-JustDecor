@@ -25,13 +25,14 @@ ingestion-verb-drink = Пити
 
 # Edible Component
 
-edible-nom = Nom. {$flavors}
-edible-nom-other = Nom.
-edible-slurp = Slurp. {$flavors}
-edible-slurp-other = Slurp.
-edible-swallow = You swallow { THE($food) }
-edible-gulp = Gulp. {$flavors}
-edible-gulp-other = Gulp.
+edible-nom = Ням. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "eat") }
+edible-nom-other = Ням.
+edible-slurp = Слюрп. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "drink") }
+edible-slurp-other = Слюрп.
+# DeltaV - Fix pills not having a taste (#5063)
+edible-swallow = Ти проковтнув { THE($food) }. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "swallow") }
+edible-gulp = Ґулп. {$flavors}
+edible-gulp-other = Ґулп.
 
 edible-has-used-storage = You cannot {$verb} { THE($food) } with an item stored inside.
 

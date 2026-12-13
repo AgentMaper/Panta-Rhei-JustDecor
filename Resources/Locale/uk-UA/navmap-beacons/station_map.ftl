@@ -10,8 +10,8 @@ nav-beacon-toggle-invisible = Невидимий
 nav-beacon-text-label = Мітка:
 nav-beacon-button-apply = Застосувати
 nav-beacon-examine-text = Він [color={$enabled ->
-    [true] forestgreen]увімкнений
-    *[false] crimson]вимкнений
+    [true] forestgreen]увімк.
+    *[false] crimson]вимк.
 }[/color] і на дисплеї написано [color={$color}]"{$label}"[/color]
 
 nav-beacon-pos-no-beacons = в глушині
