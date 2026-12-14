@@ -2,6 +2,11 @@ name: Build My Linux Server
 
 on:
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Release tag to create
+        required: true
+        type: string
 
 jobs:
   build:
@@ -40,8 +45,8 @@ jobs:
       - name: Upload to GitHub Releases
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: latest-build
-          name: Latest Server Build
+          tag_name: ${{ inputs.release_tag }}
+          name: Server Build ${{ inputs.release_tag }}
           files: |
             release/SS14.Server_linux-x64.zip
             release/SS14.Client.zip
