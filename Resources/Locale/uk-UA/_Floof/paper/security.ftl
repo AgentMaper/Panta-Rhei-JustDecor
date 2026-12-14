@@ -83,30 +83,42 @@ paperwork-security-arrest-report =
 
 
 
-paperwork-security-arrest-warrant = 
+paperwork-security-arrest-warrant =
     { paperwork-header-security }
+        {"["}mono] █ █ █▄█ ▄█▄ [/mono][/color][head=2]ОРДЕР НА АРЕШТ[/head]
     { paperwork-separator-security }
-        {"["}head=2]ОРДЕР НА АРЕШТ [/head]
-    { paperwork-separator-security }
-        {"["}bold]СЕКТОР:[/bold] Станція Флуф
-        {"["}bold]СТАНЦІЯ:[/bold] {$stationName}
-        {"["}bold]ЧАС ЗМІНИ:[/bold] XX:XX
-        {"["}bold]ОФІЦЕР, ЩО ПРОВОДИТЬ АРЕШТ: [/bold]
-        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ: [/bold]
-        {"["}bold]ПРОКУРОР: [/bold]
-        {"["}bold]ЦІЛЬ ОРДЕРА: [/bold]
-        {"["}bold]РОБОТА: [/bold]
-    { paperwork-separator-security }
-    • Причина арешту:
-    { paperwork-separator-security }
-    {"["}color=gray]Ордери дійсні лише тоді, коли видані головним суддею або секретарем суду, або за їх відсутності командуючим офіцером, главою служби безпеки або наглядачем.[/color]
-    {"["}color=#cb0000]Цей документ не є дійсним, якщо не проштампований принаймні одним із необхідних співробітників.[/color]
+    { paperwork-duplication-notice }
+        {"["}head=3]Розділ A[/head]
+        {"["}color=gray][italic]Якщо під час видачі цього ордера глава служби безпеки відсутній, вкажіть найстаршого за званням офіцера служби безпеки на момент видачі.[/italic][/color]
 
-    {"["}color=gray]This form follows NT space law.[/color]
-    {"["}color=gray]Those who abuse granted permission can be fined up to 5000 Spesos.[/color]
+        {"["}bold]СЕКТОР:[/bold] Есін-14
+        {"["}bold]СТАНЦІЯ:[/bold]
+        {"["}bold]ЧАС ЗМІНИ:[/bold]
+        {"["}bold]ГЛАВА СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ГОЛОВНИЙ СУДДЯ:[/bold]
 
     { paperwork-separator-security }
-    {"["}bold]Issuer's Signature:[/bold]
+        {"["}head=3]Розділ B[/head]
+
+        {"["}bold]ІМ'Я ПІДОЗРЮВАНОГО, ЯКОГО СЛІД АРЕШТУВАТИ:[/bold]
+
+        {"["}bold]ПІДСТАВА АРЕШТУ:[/bold]
+
+        {"["}bold]ПІДТВЕРДЖУВАЛЬНІ ДОКАЗИ:[/bold]
+
+    { paperwork-separator-security }
+        {"["}head=3]Розділ C[/head]
+        {"["}color=gray][italic]Щоб ордер був дійсним, його має підписати прокурор, секретар суду або головний суддя. Якщо жоден із них недоступний або є пом'якшувальні обставини, ордер може підписати наглядач чи глава служби безпеки.[/color][/italic]
+
+        {"["}bold]ПІДПИС І ШТАМП ПРОКУРОРА:[/bold]
+        {"["}bold]ПІДПИС І ШТАМП СЕКРЕТАРЯ СУДУ:[/bold]
+        {"["}bold]ПІДПИС І ШТАМП ГОЛОВНОГО СУДДІ:[/bold]
+
+        {"["}italic]ДОДАТКОВІ ПІДПИСИ, ЯКЩО СУДОВИЙ ВІДДІЛ НЕДОСТУПНИЙ:[/italic]
+
+        {"["}bold]ПІДПИС І ШТАМП ГЛАВИ СЛУЖБИ БЕЗПЕКИ:[/bold]
+        {"["}bold]ПІДПИС І ШТАМП НАГЛЯДАЧА:[/bold]
+        {"["}bold]ПІДПИС І ШТАМП КАПІТАНА:[/bold]
 
 paperwork-security-department-search-warrant = 
     { paperwork-header-security }

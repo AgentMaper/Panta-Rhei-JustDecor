@@ -50,8 +50,8 @@ ghost-role-information-snailspeed-description = Маленький равлик 
 ghost-role-information-snoth-name = Слимак
 ghost-role-information-snoth-description = Маленький слимачок, який не проти трохи простору. Просто залишайся в сітці!
 
-ghost-role-information-giant-spider-name = Giant Spider
-ghost-role-information-giant-spider-description = This station's inhabitants look mighty tasty, and your sticky web is perfect to catch them!
+ghost-role-information-giant-spider-name = Гігантський павук
+ghost-role-information-giant-spider-description = Мешканці цієї станції виглядають дуже смачно, а ваша липка павутина ідеально підходить для того, щоб їх зловити!
 ghost-role-information-giant-spider-rules = You are a [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] with all other giant spiders.
 
 ghost-role-information-cognizine-description = Став свідомим за допомогою магії пізнання.
@@ -105,7 +105,7 @@ ghost-role-information-sentient-carp-description = Допоможіть драк
 ghost-role-information-willow-name = кенгуру Віллоу
 ghost-role-information-willow-description = Ви кенгуру на ім'я Віллоу! Віллоу подобається боксувати.
 
-ghost-role-information-honkbot-name = Honkbot
+ghost-role-information-honkbot-name = Хонкбот
 ghost-role-information-honkbot-description = Штучна істота чистого зла.
 
 ghost-role-information-jonkbot-name = Джонкбот
@@ -202,14 +202,14 @@ ghost-role-information-Death-Squad-name = Оперативник загону с
 ghost-role-information-Death-Squad-description = Один із найкращих агентів внутрішніх справ Nanotrasen. Чекайте наказів від CentComm або офіційної особи.
 ghost-role-information-Death-Squad-rules = Від вас вимагається виконувати накази вашого начальника, ви фактично є його [color={role-type-familiar-color}][bold]{role-type-familiar-name}[/bold][/color].
 
-ghost-role-information-SyndiCat-name = SyndiCat
+ghost-role-information-SyndiCat-name = СиндіКіт
 ghost-role-information-SyndiCat-description = Ви вірний навчений вихованець ядерних оперативників з мікробомбою. Служіть панові до смерті!
 ghost-role-information-SyndiCat-rules = Ви [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] агента, який вас викликав.
 
-ghost-role-information-Cak-name = Cak
+ghost-role-information-Cak-name = Кірт
 ghost-role-information-Cak-description = Ви улюблена дитина шеф-кухаря. Ти живий тортовий кіт.
 
-ghost-role-information-BreadDog-name = BreadDog
+ghost-role-information-BreadDog-name = ХлібоПес
 ghost-role-information-BreadDog-description = Ви улюблена дитина шеф-кухаря. Ти живий хліб собака.
 
 ghost-role-information-Shiva-name = Shiva
