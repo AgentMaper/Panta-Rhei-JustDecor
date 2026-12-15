@@ -42,9 +42,9 @@ highlight-security-cyborg = Борг, Кіборг, Безпека, Секбор
 highlight-medical-cyborg = Борг, Кіборг, Медичний, Медборг, Суддівство, Cyborg, Borg, Medical, Medborg, Justice
 
 # Centcomm
-highlight-centcomm-agent = Центрком, Центральне командування, Загін смерті, Centcomm, Central Command, Death Squad, DeathSquad
-highlight-centcomm-official = Центрком, Центральне командування, "ЦК", Centcomm, Central Command, "CC"
-highlight-centcomm-quarantine-officer = Центрком, Центральне командування, "РХБЗ", Centcomm, Central Command, "CBURN"
+highlight-centcomm-agent = Центком, Центральне командування, Загін смерті, Centcomm, Central Command, Death Squad, DeathSquad
+highlight-centcomm-official = Центком, Центральне командування, "ЦК", Centcomm, Central Command, "CC"
+highlight-centcomm-quarantine-officer = Центком, Центральне командування, "РХБЗ", Centcomm, Central Command, "CBURN"
 
 # ERT
 highlight-ert-leader = "ГШР", "ЯО", Лідер, Командир, Центральне командування, "ERT", Leader, CentComm

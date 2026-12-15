@@ -5,7 +5,7 @@ uplink-akurra-name = Набір Akurra
 uplink-akurra-desc = Небезпечний і водночас високотехнологічний, легендарний Akurra у комплекті з 4 каністрами його фірмового рідкого боєприпасу.
 
 uplink-flamethrower-name = FG13 Xiuhcoatl вогнемет
-uplink-flamethrower-desc = Запросіть Nanotrasen на барбекю за допомогою цього портативного запалювального озброєння.
+uplink-flamethrower-desc = Запросіть НаноТрейзен на барбекю за допомогою цього портативного запалювального озброєння.
 
 uplink-leviathan-name = Набір Leviathan
 uplink-leviathan-desc = Іноді розмір справді має значення. У комплекті: Leviathan, 3 вибухові ракети та 2 запалювальні ракети.

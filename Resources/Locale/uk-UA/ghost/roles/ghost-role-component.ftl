@@ -199,7 +199,7 @@ ghost-role-information-hellspawn-name = Пекельний Виродок
 ghost-role-information-hellspawn-description = Принесе смерть тим, хто не слідує великому богу Нар'Сі.
 
 ghost-role-information-Death-Squad-name = Оперативник загону смерті
-ghost-role-information-Death-Squad-description = Один із найкращих агентів внутрішніх справ Nanotrasen. Чекайте наказів від CentComm або офіційної особи.
+ghost-role-information-Death-Squad-description = Один із найкращих агентів внутрішніх справ НаноТрейзен. Чекайте наказів від Центкому або офіційної особи.
 ghost-role-information-Death-Squad-rules = Від вас вимагається виконувати накази вашого начальника, ви фактично є його [color={role-type-familiar-color}][bold]{role-type-familiar-name}[/bold][/color].
 
 ghost-role-information-SyndiCat-name = СиндіКіт
@@ -291,7 +291,7 @@ ghost-role-information-science-description = Ви є частиною науко
 
 ghost-role-information-civilian-name = Цивільний
 ghost-role-information-civilian-description = Ви просто тусувалися, але, здається, опинилися в дивній ситуації...
-ghost-role-information-civilian-centcom-lawyer-name = Юрист ЦентКому
+ghost-role-information-civilian-centcom-lawyer-name = Юрист Центкому
 ghost-role-information-civilian-centcom-lawyer-description = Юрист безпосередньо з Центрального юридичного відділу.
 
 ghost-role-information-command-name = Командир

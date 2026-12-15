@@ -5,7 +5,7 @@ chat-radio-message-wrap-bold = [color={$channelColor}]{$channel}{chat-manager-la
 examine-headset-default-channel = Використовуйте {$prefix} для звичайного каналу ([color={$color}]{$channel}[/color]).
 
 chat-radio-common = Загальний
-chat-radio-centcom = ЦентКом
+chat-radio-centcom = Центком
 chat-radio-command = Керівництво
 chat-radio-engineering = Інженерний
 chat-radio-medical = Медичний

@@ -55,7 +55,7 @@ id-card-access-level-syndicate-agent = Агент Синдикату
 
 id-card-access-level-unused = You shouldn't see this
 
-id-card-access-level-central-command = Центральне Командування
+id-card-access-level-central-command = Центральне командування
 
 id-card-access-level-wizard = Чарівник
 

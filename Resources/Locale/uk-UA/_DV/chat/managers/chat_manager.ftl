@@ -1,4 +1,4 @@
-chat-speech-verb-name-vulpkanin = Вулканін
+chat-speech-verb-name-vulpkanin = Вульпканін
 chat-speech-verb-vulpkanin-1 = гарчить
 chat-speech-verb-vulpkanin-2 = гавкає
 chat-speech-verb-vulpkanin-3 = ричить

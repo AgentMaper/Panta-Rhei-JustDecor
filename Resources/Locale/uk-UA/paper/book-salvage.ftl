@@ -40,7 +40,7 @@ book-text-chemistry-insane = ХІМІЯ ІГОРА ДОВІДНИК З ХІМІ�
 
       CONCLUSION: IGOR CHEMISTRY
 
-book-text-botanics = ** Застосування ботанічних зразків, знайдених на територіях нанотехнологій
+book-text-botanics = ** Застосування ботанічних зразків, знайдених на територіях НаноТрейзен
 
       Many plants, when ground, yield useful chemicals. S. (spessmens) papaver and S. aloe vera
       are known for their basic healing properties.

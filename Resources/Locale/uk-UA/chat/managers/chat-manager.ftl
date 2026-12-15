@@ -19,7 +19,7 @@ chat-manager-no-such-channel = Не існує каналу з ключем '{$k
 chat-manager-whisper-headset-on-message = Ви не можете шепотіти у радіо!
 
 chat-manager-server-wrap-message = [bold]{$message}[/bold]
-chat-manager-sender-announcement = Центральне Командування
+chat-manager-sender-announcement = Центральне командування
 chat-manager-sender-announcement-wrap-message = [font size=14][bold]{$sender} оголошення:[/font][font size=12]
                                                 {$message}[/bold][/font]
 chat-manager-entity-say-wrap-message = [BubbleHeader][bold][Name]{$entityName}[/Name][/bold][/BubbleHeader]{chat-manager-language-hint} {$verb}, [font={$fontType} size={$fontSize}]“[BubbleContent][color={$textColor}]{$message}[/color][/BubbleContent]”[/font]

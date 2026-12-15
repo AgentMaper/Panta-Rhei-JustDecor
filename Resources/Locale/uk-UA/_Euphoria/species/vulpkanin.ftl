@@ -1,4 +1,4 @@
-marking-VulpBellyFoxF = Живіт вулканіна 2 (жіночий)
+marking-VulpBellyFoxF = Живіт вульпканіна 2 (жіночий)
 marking-VulpBellyFoxF-belly_fox-f = Живіт
-marking-VulpBellyFullF = Живіт вулканіна 1 (жіночий)
+marking-VulpBellyFullF = Живіт вульпканіна 1 (жіночий)
 marking-VulpBellyFullF-belly_full-f = Живіт

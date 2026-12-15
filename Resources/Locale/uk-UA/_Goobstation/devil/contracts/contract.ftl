@@ -5,7 +5,7 @@ devil-contract-early-sign-failed = Укладач угоди має спершу
 devil-contract-no-soul-sign-failed = У вас немає душі для продажу!
 devil-sign-invalid-user = У вас немає сили виконати цей контракт!
 revival-contract-no-mind = У них немає розуму, щоб прийняти угоду!
-devil-contract-mind-shielded-failed = З вашого нанотрейзенівського™ щитка розуму лунає голос: «Гарна спроба».
+devil-contract-mind-shielded-failed = З вашого наноТрейзенівського™ щитка розуму лунає голос: «Гарна спроба».
 
 contract-summon-flavor = Рука {$name} спалахує полум'ям, перш ніж розкрити чорний сувій пергаменту...
 burn-contract-prompt = Спалити контракт.
