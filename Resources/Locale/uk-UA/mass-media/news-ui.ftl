@@ -16,7 +16,7 @@ news-write-ui-delete-text = Видалити
 news-write-ui-publish-text = Опублікувати
 news-write-ui-create-text = Створити
 news-write-ui-cancel-text = Скасувати
-news-write-ui-save-text = Save
+news-write-ui-save-text = Зберегти
 news-write-ui-preview-text = Попередній перегляд
 news-write-ui-article-count-0 = 0 Статей
 news-write-ui-article-count-text = {$count} Статей
@@ -35,4 +35,4 @@ news-write-ui-richtext-tooltip = Статті новин підтримують 
     {"[bullet/]bullet[/color]"}
 
 news-pda-notification-header = Нова стаття в новинах
-news-publish-admin-announcement = {$actor} published news article {$title} by {$author}
+news-publish-admin-announcement = {$actor} опублікував новинну статтю {$title} від {$author}

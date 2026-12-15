@@ -17,4 +17,4 @@ ban-list-hwid = HWID: {$hwid}
 ban-list-guid = GUID: {$guid}
 ban-list-permanent = ПОСТІЙНИЙ
 ban-list-unbanned = Розбанено: {$date}
-ban-list-unbanned-by = By {$unbanner}
+ban-list-unbanned-by = Хто розбанив: {$unbanner}

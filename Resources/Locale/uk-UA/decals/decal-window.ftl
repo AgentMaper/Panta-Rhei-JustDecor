@@ -1,4 +1,4 @@
-decal-placer-window-title = Decal Placer
+decal-placer-window-title = Розміщувач декалей
 decal-placer-window-use-color = Індивідуальний Колір
 decal-placer-window-rotation = Обертанння
 decal-placer-window-zindex = Глибина Промальовування

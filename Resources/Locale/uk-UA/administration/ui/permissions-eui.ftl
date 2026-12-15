@@ -14,7 +14,7 @@ permissions-eui-edit-admin-window-title-edit-placeholder = Користувац�
 permissions-eui-edit-admin-window-no-rank-button = Без звання
 permissions-eui-edit-admin-rank-window-name-edit-placeholder = Назва рангу
 permissions-eui-edit-admin-title-control-text = ні
-permissions-eui-edit-admin-window-suspended = Suspended?
+permissions-eui-edit-admin-window-suspended = Призупинено?
 permissions-eui-edit-no-rank-text = ні
 permissions-eui-edit-title-button = Редагувати
 permissions-eui-edit-admin-rank-button = Редагувати
@@ -22,5 +22,5 @@ permissions-eui-edit-admin-rank-window-title = Редагувати Ранг А�
 permissions-eui-edit-admin-window-save-button = Зберегти
 permissions-eui-edit-admin-window-remove-flag-button = Видалити
 
-cmd-permissions-desc = Opens the admin permissions panel.
-cmd-permissions-help = Usage: permissions
+cmd-permissions-desc = Відкриває панель дозволів адміністратора.
+cmd-permissions-help = Використання: permissions

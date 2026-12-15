@@ -1,255 +1,255 @@
-marking-VulpEar-vulp = Vulpkanin ears (base)
-marking-VulpEar-vulp-inner = Vulpkanin ears (inner)
-marking-VulpEar = Vulpkanin
+marking-VulpEar-vulp = Вуха вулканіна (основа)
+marking-VulpEar-vulp-inner = Вуха вулканіна (внутрішня частина)
+marking-VulpEar = Вулканін
 
-marking-VulpEarFade-vulp = Vulpkanin ears (base)
-marking-VulpEarFade-vulp-fade = Vulpkanin ears (fade)
-marking-VulpEarFade = Vulpkanin (fade)
+marking-VulpEarFade-vulp = Вуха вулканіна (основа)
+marking-VulpEarFade-vulp-fade = Вуха вулканіна (перехід)
+marking-VulpEarFade = Вулканін (перехід)
 
-marking-VulpEarSharp-vulp = Vulpkanin ears (base)
-marking-VulpEarSharp-vulp-sharp = Vulpkanin ears (sharp)
-marking-VulpEarSharp = Vulpkanin (sharp)
+marking-VulpEarSharp-vulp = Вуха вулканіна (основа)
+marking-VulpEarSharp-vulp-sharp = Вуха вулканіна (гострі)
+marking-VulpEarSharp = Вулканін (гострі)
 
-marking-VulpEarJackal-jackal = Jackal ears (base)
-marking-VulpEarJackal-jackal-inner = Jackal ears (inner)
-marking-VulpEarJackal = Vulpkanin Jackal
+marking-VulpEarJackal-jackal = Вуха шакала (основа)
+marking-VulpEarJackal-jackal-inner = Вуха шакала (внутрішня частина)
+marking-VulpEarJackal = Вулканін-шакал
 
-marking-VulpEarTerrier-terrier = Terrier ears (base)
-marking-VulpEarTerrier-terrier-inner = Terrier ears (inner)
-marking-VulpEarTerrier = Vulpkanin Terrier
+marking-VulpEarTerrier-terrier = Вуха тер'єра (основа)
+marking-VulpEarTerrier-terrier-inner = Вуха тер'єра (внутрішня частина)
+marking-VulpEarTerrier = Вулканін-тер'єр
 
-marking-VulpEarWolf-wolf = Wolf ears (base)
-marking-VulpEarWolf-wolf-inner = Wolf ears (inner)
-marking-VulpEarWolf = Vulpkanin Wolf
+marking-VulpEarWolf-wolf = Вовчі вуха (основа)
+marking-VulpEarWolf-wolf-inner = Вовчі вуха (внутрішня частина)
+marking-VulpEarWolf = Вулканін-вовк
 
-marking-VulpEarFennec-fennec = Fennec ears (base)
-marking-VulpEarFennec-fennec-inner = Fennec ears (inner)
-marking-VulpEarFennec = Vulpkanin Fennec
+marking-VulpEarFennec-fennec = Вуха фенека (основа)
+marking-VulpEarFennec-fennec-inner = Вуха фенека (внутрішня частина)
+marking-VulpEarFennec = Вулканін-фенек
 
-marking-VulpEarFox-fox = Fox ears (base)
-marking-VulpEarFox-fox-inner = Fox ears (inner)
-marking-VulpEarFox = Vulpkanin Fox
+marking-VulpEarFox-fox = Лисячі вуха (основа)
+marking-VulpEarFox-fox-inner = Лисячі вуха (внутрішня частина)
+marking-VulpEarFox = Вулканін-лисиця
 
-marking-VulpEarOtie-otie = Otie ears (base)
-marking-VulpEarOtie-otie-inner = Otie ears (inner)
-marking-VulpEarOtie = Vulpkanin Otie
+marking-VulpEarOtie-otie = Вуха оті (основа)
+marking-VulpEarOtie-otie-inner = Вуха оті (внутрішня частина)
+marking-VulpEarOtie = Вулканін-оті
 
-marking-VulpEarTajaran-msai = Tajaran ears (base)
-marking-VulpEarTajaran-msai-inner = Tajaran ears (inner)
-marking-VulpEarTajaran = Vulpkanin Tajaran
+marking-VulpEarTajaran-msai = Вуха таджара (основа)
+marking-VulpEarTajaran-msai-inner = Вуха таджара (внутрішня частина)
+marking-VulpEarTajaran = Вулканін-таджар
 
-marking-VulpEarShock-shock = Shock ears
-marking-VulpEarShock = Vulpkanin Shock
+marking-VulpEarShock-shock = Вуха шок
+marking-VulpEarShock = Вулканін-шок
 
-marking-VulpEarCoyote-coyote = Coyote ears
-marking-VulpEarCoyote = Vulpkanin Coyote
+marking-VulpEarCoyote-coyote = Вуха койота
+marking-VulpEarCoyote = Вулканін-койот
 
-marking-VulpEarDalmatian-dalmatian = Dalmatian ears
-marking-VulpEarDalmatian = Vulpkanin Dalmatian
+marking-VulpEarDalmatian-dalmatian = Вуха далматина
+marking-VulpEarDalmatian = Вулканін-далматин
 
 
-marking-VulpSnoutAlt-muzzle_alt = Muzzle
-marking-VulpSnoutAlt-nose = Nose
-marking-VulpSnoutAlt = Vulpkanin Muzzle 2
+marking-VulpSnoutAlt-muzzle_alt = Морда
+marking-VulpSnoutAlt-nose = Ніс
+marking-VulpSnoutAlt = Морда вулканіна 2
 
-marking-VulpSnout-muzzle = Muzzle
-marking-VulpSnout-nose = Nose
-marking-VulpSnout = Vulpkanin Muzzle
+marking-VulpSnout-muzzle = Морда
+marking-VulpSnout-nose = Ніс
+marking-VulpSnout = Морда вулканіна
 
-marking-VulpSnoutSharp-muzzle_sharp = Muzzle
-marking-VulpSnoutSharp-nose = Nose
-marking-VulpSnoutSharp = Vulpkanin Muzzle (sharp)
+marking-VulpSnoutSharp-muzzle_sharp = Морда
+marking-VulpSnoutSharp-nose = Ніс
+marking-VulpSnoutSharp = Морда вулканіна (гостра)
 
-marking-VulpSnoutFade-muzzle_fade = Muzzle
-marking-VulpSnoutFade-nose = Nose
-marking-VulpSnoutFade = Vulpkanin Muzzle (fade)
+marking-VulpSnoutFade-muzzle_fade = Морда
+marking-VulpSnoutFade-nose = Ніс
+marking-VulpSnoutFade = Морда вулканіна (перехід)
 
-marking-VulpSnoutNose-nose = Nose
-marking-VulpSnoutNose = Vulpkanin Nose
+marking-VulpSnoutNose-nose = Ніс
+marking-VulpSnoutNose = Ніс вулканіна
 
-marking-VulpSnoutMask-mask = Mask
-marking-VulpSnoutMask-nose = Nose
-marking-VulpSnoutMask = Vulpkanin Mask
+marking-VulpSnoutMask-mask = Маска
+marking-VulpSnoutMask-nose = Ніс
+marking-VulpSnoutMask = Маска вулканіна
 
-marking-VulpSnoutVulpine-vulpine = Vulpine (base)
-marking-VulpSnoutVulpine-vulpine-lines = Vulpine (lines)
-marking-VulpSnoutVulpine = Vulpkanin Vulpine
+marking-VulpSnoutVulpine-vulpine = Лисяча (основа)
+marking-VulpSnoutVulpine-vulpine-lines = Лисяча (смуги)
+marking-VulpSnoutVulpine = Лисяча морда вулканіна
 
-marking-VulpSnoutSwift-vulpine-lines = Swift
-marking-VulpSnoutSwift = Vulpkanin Swift
+marking-VulpSnoutSwift-vulpine-lines = Стрімка
+marking-VulpSnoutSwift = Морда вулканіна (стрімка)
 
-marking-VulpSnoutBlaze-blaze = Blaze
-marking-VulpSnoutBlaze = Vulpkanin Blaze
+marking-VulpSnoutBlaze-blaze = Полум'я
+marking-VulpSnoutBlaze = Морда вулканіна (полум'я)
 
-marking-VulpSnoutPatch-patch = Patch
-marking-VulpSnoutPatch = Vulpkanin Patch
+marking-VulpSnoutPatch-patch = Пляма
+marking-VulpSnoutPatch = Морда вулканіна (пляма)
 
 
-marking-VulpHeadTiger-tiger_head = Tiger stripes
-marking-VulpHeadTiger = Vulpkanin Tiger stripes (head)
+marking-VulpHeadTiger-tiger_head = Тигрові смуги
+marking-VulpHeadTiger = Тигрові смуги вулканіна (голова)
 
-marking-VulpHeadTigerFace-tiger_face = Tiger stripes
-marking-VulpHeadTigerFace = Vulpkanin Tiger stripes (face)
+marking-VulpHeadTigerFace-tiger_face = Тигрові смуги
+marking-VulpHeadTigerFace = Тигрові смуги вулканіна (обличчя)
 
-marking-VulpHeadSlash-slash = Slash
-marking-VulpHeadSlash = Vulpkanin Slash
+marking-VulpHeadSlash-slash = Поріз
+marking-VulpHeadSlash = Поріз вулканіна
 
 
-marking-VulpTail-vulp = Vulpkanin tail (base)
-marking-VulpTail-vulp-fade = Vulpkanin tail (fade)
-marking-VulpTail = Vulpkanin
+marking-VulpTail-vulp = Хвіст вулканіна (основа)
+marking-VulpTail-vulp-fade = Хвіст вулканіна (перехід)
+marking-VulpTail = Вулканін
 
-marking-VulpTailTip-vulp = Vulpkanin tail (base)
-marking-VulpTailTip-vulp-tip = Vulpkanin tail (tip)
-marking-VulpTailTip = Vulpkanin (tip)
+marking-VulpTailTip-vulp = Хвіст вулканіна (основа)
+marking-VulpTailTip-vulp-tip = Хвіст вулканіна (кінчик)
+marking-VulpTailTip = Вулканін (кінчик)
 
-marking-VulpTailWag-vulp_wag = Vulpkanin tail (base)
-marking-VulpTailWag-vulp_wag-fade = Vulpkanin tail (fade)
-marking-VulpTailWag = Vulpkanin (wag)
+marking-VulpTailWag-vulp_wag = Хвіст вулканіна (основа)
+marking-VulpTailWag-vulp_wag-fade = Хвіст вулканіна (перехід)
+marking-VulpTailWag = Вулканін (мах)
 
-marking-VulpTailWagTip-vulp_wag = Vulpkanin tail (base)
-marking-VulpTailWagTip-vulp_wag-tip = Vulpkanin tail (tip)
-marking-VulpTailWagTip = Vulpkanin (wag, tip)
+marking-VulpTailWagTip-vulp_wag = Хвіст вулканіна (основа)
+marking-VulpTailWagTip-vulp_wag-tip = Хвіст вулканіна (кінчик)
+marking-VulpTailWagTip = Вулканін (мах, кінчик)
 
-marking-VulpTailAlt-vulp_alt = Vulpkanin tail (base)
-marking-VulpTailAlt-vulp_alt-fade = Vulpkanin tail (fade)
-marking-VulpTailAlt = Vulpkanin (alt)
+marking-VulpTailAlt-vulp_alt = Хвіст вулканіна (основа)
+marking-VulpTailAlt-vulp_alt-fade = Хвіст вулканіна (перехід)
+marking-VulpTailAlt = Вулканін (альт.)
 
-marking-VulpTailAltTip-vulp_alt = Vulpkanin tail (base)
-marking-VulpTailAltTip-vulp_alt-tip = Vulpkanin tail (tip)
-marking-VulpTailAltTip = Vulpkanin (alt, tip)
+marking-VulpTailAltTip-vulp_alt = Хвіст вулканіна (основа)
+marking-VulpTailAltTip-vulp_alt-tip = Хвіст вулканіна (кінчик)
+marking-VulpTailAltTip = Вулканін (альт., кінчик)
 
-marking-VulpTailLong-long = Long tail (base)
-marking-VulpTailLong-long-tip = Long tail (tip)
-marking-VulpTailLong = Vulpkanin Long
+marking-VulpTailLong-long = Довгий хвіст (основа)
+marking-VulpTailLong-long-tip = Довгий хвіст (кінчик)
+marking-VulpTailLong = Вулканін (довгий)
 
-marking-VulpTailFox-fox = Fox tail (base)
-marking-VulpTailFox-fox-fade = Fox tail (fade)
-marking-VulpTailFox = Vulpkanin Fox
+marking-VulpTailFox-fox = Лисячий хвіст (основа)
+marking-VulpTailFox-fox-fade = Лисячий хвіст (перехід)
+marking-VulpTailFox = Вулканін-лисиця
 
-marking-VulpTailFoxTip-fox = Fox tail (base)
-marking-VulpTailFoxTip-fox-tip = Fox tail (fade)
-marking-VulpTailFoxTip = Vulpkanin Fox (tip)
+marking-VulpTailFoxTip-fox = Лисячий хвіст (основа)
+marking-VulpTailFoxTip-fox-tip = Лисячий хвіст (перехід)
+marking-VulpTailFoxTip = Вулканін-лисиця (кінчик)
 
-marking-VulpTailFoxWag-fox_wag = Fox tail (base)
-marking-VulpTailFoxWag-fox_wag-fade = Fox tail (fade)
-marking-VulpTailFoxWag = Vulpkanin Fox (wag)
+marking-VulpTailFoxWag-fox_wag = Лисячий хвіст (основа)
+marking-VulpTailFoxWag-fox_wag-fade = Лисячий хвіст (перехід)
+marking-VulpTailFoxWag = Вулканін-лисиця (мах)
 
-marking-VulpTailFoxWagTip-fox_wag = Fox tail (base)
-marking-VulpTailFoxWagTip-fox_wag-tip = Fox tail (tip)
-marking-VulpTailFoxWagTip = Vulpkanin Fox (wag, tip)
+marking-VulpTailFoxWagTip-fox_wag = Лисячий хвіст (основа)
+marking-VulpTailFoxWagTip-fox_wag-tip = Лисячий хвіст (кінчик)
+marking-VulpTailFoxWagTip = Вулканін-лисиця (мах, кінчик)
 
-marking-VulpTailBushy-bushfluff = Bush tail
-marking-VulpTailBushy = Vulpkanin Bush
+marking-VulpTailBushy-bushfluff = Пухнастий хвіст
+marking-VulpTailBushy = Вулканін (пухнастий)
 
-marking-VulpTailBushyWag-bushfluff_wag = Bush tail
-marking-VulpTailBushyWag = Vulpkanin Bush (wag)
+marking-VulpTailBushyWag-bushfluff_wag = Пухнастий хвіст
+marking-VulpTailBushyWag = Вулканін (пухнастий, мах)
 
-marking-VulpTailCoyote-coyote = Coyote tail
-marking-VulpTailCoyote = Vulpkanin Coyote
+marking-VulpTailCoyote-coyote = Хвіст койота
+marking-VulpTailCoyote = Вулканін-койот
 
-marking-VulpTailCoyoteWag-coyote_wag = Coyote tail
-marking-VulpTailCoyoteWag = Vulpkanin Coyote (wag)
+marking-VulpTailCoyoteWag-coyote_wag = Хвіст койота
+marking-VulpTailCoyoteWag = Вулканін-койот (мах)
 
-marking-VulpTailCorgiWag-corgi_wag = Crogi tail
-marking-VulpTailCorgiWag = Vulpkanin Corgi (wag)
+marking-VulpTailCorgiWag-corgi_wag = Хвіст коргі
+marking-VulpTailCorgiWag = Вулканін-коргі (мах)
 
-marking-VulpTailHusky-husky-inner = Husky tail (inner)
-marking-VulpTailHusky-husky-outer = Husky tail (outer)
-marking-VulpTailHusky = Vulpkanin Husky
+marking-VulpTailHusky-husky-inner = Хвіст хаскі (внутрішня частина)
+marking-VulpTailHusky-husky-outer = Хвіст хаскі (зовнішня частина)
+marking-VulpTailHusky = Вулканін-хаскі
 
-marking-VulpTailHuskyAlt-husky = Husky tail
-marking-VulpTailHuskyAlt = Vulpkanin Husky (alt)
+marking-VulpTailHuskyAlt-husky = Хвіст хаскі
+marking-VulpTailHuskyAlt = Вулканін-хаскі (альт.)
 
-marking-VulpTailFox2-fox2 = Fox tail
-marking-VulpTailFox2 = Vulpkanin Fox 2
+marking-VulpTailFox2-fox2 = Лисячий хвіст
+marking-VulpTailFox2 = Вулканін-лисиця 2
 
-marking-VulpTailFox3-fox3 = Fox tail (base)
-marking-VulpTailFox3-fox3-tip = Fox tail (tip)
-marking-VulpTailFox3 = Vulpkanin Fox 3
+marking-VulpTailFox3-fox3 = Лисячий хвіст (основа)
+marking-VulpTailFox3-fox3-tip = Лисячий хвіст (кінчик)
+marking-VulpTailFox3 = Вулканін-лисиця 3
 
-marking-VulpTailFennec-fennec = Fennec tail
-marking-VulpTailFennec = Vulpkanin Fennec
+marking-VulpTailFennec-fennec = Хвіст фенека
+marking-VulpTailFennec = Вулканін-фенек
 
-marking-VulpTailOtie-otie = Otie tail
-marking-VulpTailOtie = Vulpkanin Otie
+marking-VulpTailOtie-otie = Хвіст оті
+marking-VulpTailOtie = Вулканін-оті
 
-marking-VulpTailFluffy-fluffy = Fluffy tail
-marking-VulpTailFluffy = Vulpkanin Fluffy
+marking-VulpTailFluffy-fluffy = Пухнастий хвіст
+marking-VulpTailFluffy = Вулканін (пухнастий)
 
-marking-VulpTailDalmatianWag-dalmatian_wag = Dalmatian tail
-marking-VulpTailDalmatianWag = Vulpkanin Dalmatian (wag)
+marking-VulpTailDalmatianWag-dalmatian_wag = Хвіст далматина
+marking-VulpTailDalmatianWag = Вулканін-далматин (мах)
 
 
-marking-VulpBellyCrest-belly_crest = Belly
-marking-VulpBellyCrest = Vulpkanin Belly Crest
+marking-VulpBellyCrest-belly_crest = Живіт
+marking-VulpBellyCrest = Живіт вулканіна (гребінь)
 
-marking-VulpBellyFull-belly_full = Belly
-marking-VulpBellyFull = Vulpkanin Belly 1
+marking-VulpBellyFull-belly_full = Живіт
+marking-VulpBellyFull = Живіт вулканіна 1
 
-marking-VulpBellyFox-belly_fox = Belly
-marking-VulpBellyFox = Vulpkanin Belly 2
+marking-VulpBellyFox-belly_fox = Живіт
+marking-VulpBellyFox = Живіт вулканіна 2
 
 
-marking-VulpBodyPointsCrest-points_crest = Points (crest)
-marking-VulpBodyPointsCrest = Vulpkanin Points (crest)
+marking-VulpBodyPointsCrest-points_crest = Плями (гребінь)
+marking-VulpBodyPointsCrest = Плями вулканіна (гребінь)
 
-marking-VulpBodyPointsFade-points_fade = Vulpkanin Points (fade)
-marking-VulpBodyPointsFade = Vulpkanin Points (fade)
+marking-VulpBodyPointsFade-points_fade = Плями вулканіна (перехід)
+marking-VulpBodyPointsFade = Плями вулканіна (перехід)
 
-marking-VulpBodyPointsSharp-points_sharp = Vulpkanin Points (sharp)
-marking-VulpBodyPointsSharp = Vulpkanin Points (sharp)
+marking-VulpBodyPointsSharp-points_sharp = Плями вулканіна (гострі)
+marking-VulpBodyPointsSharp = Плями вулканіна (гострі)
 
 
-marking-VulpPointsFeet-points_feet = Points Feet
-marking-VulpPointsFeet = Vulpkanin Points Feet
+marking-VulpPointsFeet-points_feet = Плями на стопах
+marking-VulpPointsFeet = Плями вулканіна на стопах
 
-marking-VulpPointsCrestLegs-points_crest-legs = Points (crest)
-marking-VulpPointsCrestLegs = Vulpkanin Points Legs (crest)
+marking-VulpPointsCrestLegs-points_crest-legs = Плями (гребінь)
+marking-VulpPointsCrestLegs = Плями вулканіна на ногах (гребінь)
 
-marking-VulpPointsFadeLegs-points_fade-legs = Points (fade)
-marking-VulpPointsFadeLegs = Vulpkanin Points Legs (fade)
+marking-VulpPointsFadeLegs-points_fade-legs = Плями (перехід)
+marking-VulpPointsFadeLegs = Плями вулканіна на ногах (перехід)
 
-marking-VulpPointsSharpLegs-points_sharp-legs = Points (sharp)
-marking-VulpPointsSharpLegs = Vulpkanin Points Legs (sharp)
+marking-VulpPointsSharpLegs-points_sharp-legs = Плями (гострі)
+marking-VulpPointsSharpLegs = Плями вулканіна на ногах (гострі)
 
 
-marking-VulpPointsHands-points_hands = Points Hands
-marking-VulpPointsHands = Vulpkanin Points Hands
+marking-VulpPointsHands-points_hands = Плями на кистях
+marking-VulpPointsHands = Плями вулканіна на кистях
 
-marking-VulpPointsCrestArms-points_crest-arms = Points (crest)
-marking-VulpPointsCrestArms = Vulpkanin Points Arms (crest)
+marking-VulpPointsCrestArms-points_crest-arms = Плями (гребінь)
+marking-VulpPointsCrestArms = Плями вулканіна на руках (гребінь)
 
-marking-VulpPointsFadeArms-points_fade-arms = Points (fade)
-marking-VulpPointsFadeArms = Vulpkanin Points Arms (fade)
+marking-VulpPointsFadeArms-points_fade-arms = Плями (перехід)
+marking-VulpPointsFadeArms = Плями вулканіна на руках (перехід)
 
-marking-VulpPointsSharpArms-points_sharp-arms = Points (sharp)
-marking-VulpPointsSharpArms = Vulpkanin Points Arms (sharp)
+marking-VulpPointsSharpArms-points_sharp-arms = Плями (гострі)
+marking-VulpPointsSharpArms = Плями вулканіна на руках (гострі)
 
 
-marking-VulpHairAdhara = Adhara
-marking-VulpHairAnita = Anita
-marking-VulpHairApollo = Apollo
-marking-VulpHairBelle = Belle
-marking-VulpHairBraided = Braided Hair
-marking-VulpHairBun = Bun
-marking-VulpHairCleanCut = Clean Cut
-marking-VulpHairCurl = Curl
-marking-VulpHairHawk = Hawk
-marking-VulpHairJagged = Jagged
-marking-VulpHairJeremy = Jeremy
-marking-VulpHairKajam = Kajam
-marking-VulpHairKeid = Keid
-marking-VulpHairKleeia = Kleeia
-marking-VulpHairMizar = Mizar
-marking-VulpHairPunkBraided = Punk Braided
-marking-VulpHairRaine = Raine
-marking-VulpHairRough = Rough
-marking-VulpHairShort = Short Hair
-marking-VulpHairShort2 = Short Hair 2
-marking-VulpHairSpike = Spike
+marking-VulpHairAdhara = Адхара
+marking-VulpHairAnita = Аніта
+marking-VulpHairApollo = Аполло
+marking-VulpHairBelle = Бель
+marking-VulpHairBraided = Заплетене волосся
+marking-VulpHairBun = Пучок
+marking-VulpHairCleanCut = Акуратна стрижка
+marking-VulpHairCurl = Кучері
+marking-VulpHairHawk = Ірокез
+marking-VulpHairJagged = Рвана стрижка
+marking-VulpHairJeremy = Джеремі
+marking-VulpHairKajam = Каджам
+marking-VulpHairKeid = Кеїд
+marking-VulpHairKleeia = Клея
+marking-VulpHairMizar = Мізар
+marking-VulpHairPunkBraided = Панковські коси
+marking-VulpHairRaine = Рейн
+marking-VulpHairRough = Неохайна стрижка
+marking-VulpHairShort = Коротке волосся
+marking-VulpHairShort2 = Коротке волосся 2
+marking-VulpHairSpike = Шипи
 
-marking-VulpFacialHairRuff = Ruff
-marking-VulpFacialHairElder = Elder
-marking-VulpFacialHairElderChin = Elder Chin
-marking-VulpFacialHairKita = Kita
+marking-VulpFacialHairRuff = Грива
+marking-VulpFacialHairElder = Старійшина
+marking-VulpFacialHairElderChin = Підборіддя старійшини
+marking-VulpFacialHairKita = Кіта

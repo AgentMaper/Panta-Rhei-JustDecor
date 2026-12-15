@@ -8,7 +8,7 @@ admin-ui-baby-jail-show-reason = Показати причину
 admin-ui-baby-jail-show-reason-tooltip = Покажіть користувачеві, чому він був заблокований дитячим садочком.
 
 admin-ui-baby-jail-max-account-age = Макс. Вік облікового запису
-admin-ui-baby-jail-max-overall-minutes = Max. Overall Playtime
+admin-ui-baby-jail-max-overall-minutes = Макс. загальний час гри
 
 admin-ui-baby-jail-is-enabled = [font size=20][bold]"Дитячий садок" наразі увімкнений[/bold][/font]
 

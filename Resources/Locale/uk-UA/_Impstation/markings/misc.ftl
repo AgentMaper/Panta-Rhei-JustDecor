@@ -172,3 +172,6 @@ marking-ChitinidBeetleHorn2 = Ріг жука (списоподібний)
 marking-ChitinidBeetleHorn2-chitinidbeetlehorn2 = Ріг жука (роздвоєний)
 
 
+marking-VoxTailSplit = Подвійний
+
+marking-VoxTailSplit-voxtailsplit = Подвійний

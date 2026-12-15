@@ -1,4 +1,4 @@
-admin-ui-panic-bunker-window-title = Panic Bunker
+admin-ui-panic-bunker-window-title = Панік-бункер
 
 admin-ui-panic-bunker-enabled = Бункер Увімкнено
 admin-ui-panic-bunker-disabled = Бункер Відключено
@@ -16,7 +16,7 @@ admin-ui-panic-bunker-show-reason = Показати Причину
 admin-ui-panic-bunker-show-reason-tooltip = Показати користувачеві, чому він не може зайти.
 
 admin-ui-panic-bunker-min-account-age = Мін. Вік Акаунту
-admin-ui-panic-bunker-min-overall-minutes = Min. Overall Playtime
+admin-ui-panic-bunker-min-overall-minutes = Мін. загальний час гри
 
 admin-ui-panic-bunker-is-enabled = Наразі увімкнено бункер.
 

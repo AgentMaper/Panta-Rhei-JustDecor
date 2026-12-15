@@ -1,4 +1,4 @@
-admin-player-actions-reason = Reason
+admin-player-actions-reason = Причина
 admin-player-actions-bans = Бани
 admin-player-actions-notes = Нотатки
 admin-player-actions-kick = Кікнути
@@ -12,3 +12,4 @@ admin-player-actions-player-panel = Відкрити панель гравця
 admin-player-actions-clone = Клонувати
 admin-player-actions-follow = Слідкувати
 admin-player-actions-confirm = Ви впевнені?
+admin-player-actions-check-afk = Перевірити AFK

@@ -1,6 +1,6 @@
 admin-logs-title = Адмін логи
 admin-logs-count = Показано {$showing}/{$total} за {$round}
-admin-logs-export = Export
+admin-logs-export = Експорт
 admin-logs-pop-out = Поп-аут
 
 # Round

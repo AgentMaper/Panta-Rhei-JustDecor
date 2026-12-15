@@ -18,3 +18,15 @@ marking-UndershirtNanotrasen = Нижня сорочка (NanoTrasen)
 
 marking-UndershirtBraStrapless-strapless = Бюстгальтер
 marking-UndershirtBraStrapless = Бюстгальтер (без бретелей)
+
+marking-UndershirtRolled-rolled_undershirt = Майка
+
+marking-UndershirtRolled = Майка (підкочена)
+
+marking-UndershirtSleeveless-sleeveless = Майка без рукавів
+
+marking-UndershirtSleeveless = Майка без рукавів
+
+marking-UndershirtRolledSleeveless-rolled_undershirt_sleeveless = Майка без рукавів
+
+marking-UndershirtRolledSleeveless = Майка без рукавів (підкочена)

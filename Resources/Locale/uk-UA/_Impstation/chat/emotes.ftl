@@ -4,4 +4,4 @@ chat-emote-name-coo = Вур
 
 # Message
 chat-emote-msg-blink = моргає
-chat-emote-msg-coo = coos.
+chat-emote-msg-coo = воркує.

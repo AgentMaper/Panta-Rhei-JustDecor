@@ -1,6 +1,6 @@
-ghost-command-description = Give up on life and become a ghost.
+ghost-command-description = Здайтеся на волю долі й станьте привидом.
 ghost-command-help-text = Команда привида перетворює вас на привида та робить персонажа, яким ви грали, постійно кататонічним.  
                           Зверніть увагу, що після перетворення на привида ви не зможете повернутися у тіло свого персонажа.
 ghost-command-no-session = У вас немає сесії, ви не можете стати привидом.
 ghost-command-denied = Ви не можете стати привидом зараз.
-ghost-command-error-lobby = You can't ghost right now. You are not in the game!
+ghost-command-error-lobby = Зараз ви не можете стати привидом. Ви не в грі!

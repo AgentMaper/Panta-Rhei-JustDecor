@@ -15,7 +15,7 @@ ui-vote-create-title = Голосування
 ui-vote-create-button = Голосування
 
 # Follow button in the vote create menu
-ui-vote-follow-button = Follow User
+ui-vote-follow-button = Стежити за користувачем
 
 # Timeout text if a standard vote type is currently on timeout.
 ui-vote-type-timeout = Це голосування вже нещодавно відбулось. Зачекайте: ({$remaining})

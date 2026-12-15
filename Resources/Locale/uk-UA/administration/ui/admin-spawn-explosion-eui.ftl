@@ -15,15 +15,15 @@ admin-explosion-eui-label-spread = Розширення
 admin-explosion-eui-label-distance = Відстань
 admin-explosion-eui-label-spawn = Кабум!
 
-cmd-explosionui-desc = Opens a window for easy access to station destruction.
-cmd-explosionui-help = Usage: explosionui
+cmd-explosionui-desc = Відкриває вікно для швидкого знищення станції.
+cmd-explosionui-help = Використання: explosionui
 
-cmd-explosion-desc = Train go boom
-cmd-explosion-help = Usage: explosion [intensity] [slope] [maxIntensity] [x y] [mapId] [prototypeId]
-cmd-explosion-failed-to-parse-intensity = Failed to parse intensity: {$value}
-cmd-explosion-failed-to-parse-float = Failed to parse float: {$value}
-cmd-explosion-failed-to-parse-coords = Failed to parse coordinates: {$value1} {$value2}
-cmd-explosion-failed-to-parse-map-id = Failed to parse map ID: {$value}
-cmd-explosion-need-coords-explicit = Failed get default coordinates/map via player's transform. Need to specify explicitly.
-cmd-explosion-unknown-prototype = Unknown explosion prototype: {$value}
-cmd-explosion-no-prototypes = Prototype manager has no explosion prototypes?
+cmd-explosion-desc = Потяг іде бум
+cmd-explosion-help = Використання: explosion [інтенсивність] [нахил] [макс. інтенсивність] [x y] [mapId] [prototypeId]
+cmd-explosion-failed-to-parse-intensity = Не вдалося розібрати інтенсивність: {$value}
+cmd-explosion-failed-to-parse-float = Не вдалося розібрати число: {$value}
+cmd-explosion-failed-to-parse-coords = Не вдалося розібрати координати: {$value1} {$value2}
+cmd-explosion-failed-to-parse-map-id = Не вдалося розібрати ID мапи: {$value}
+cmd-explosion-need-coords-explicit = Не вдалося отримати стандартні координати/мапу з трансформації гравця. Потрібно вказати їх явно.
+cmd-explosion-unknown-prototype = Невідомий прототип вибуху: {$value}
+cmd-explosion-no-prototypes = У менеджера прототипів немає прототипів вибуху?

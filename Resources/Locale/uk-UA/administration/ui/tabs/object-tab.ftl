@@ -1,4 +1,4 @@
-object-tab-entity-id = Entity ID
+object-tab-entity-id = ID сутності
 object-tab-object-name = Назва об'єкта
 
 object-tab-object-type = Тип об'єкта:
@@ -9,5 +9,5 @@ object-tab-object-type-maps = Карти
 object-tab-object-type-stations = Станції
 object-tab-refresh-button = Оновити
 
-object-tab-entity-teleport = Teleport
-object-tab-entity-delete = Delete
+object-tab-entity-teleport = Телепортувати
+object-tab-entity-delete = Видалити

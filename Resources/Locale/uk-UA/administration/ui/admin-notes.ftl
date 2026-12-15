@@ -65,13 +65,13 @@ admin-note-editor-submit = Надіслати
 admin-note-editor-submit-confirm = Ви впевнені?
 
 # Time
-admin-note-button-minutes = Minutes
-admin-note-button-hours = Hours
-admin-note-button-days = Days
-admin-note-button-weeks = Weeks
-admin-note-button-months = Months
-admin-note-button-years = Years
-admin-note-button-centuries = Centuries
+admin-note-button-minutes = Хвилини
+admin-note-button-hours = Години
+admin-note-button-days = Дні
+admin-note-button-weeks = Тижні
+admin-note-button-months = Місяці
+admin-note-button-years = Роки
+admin-note-button-centuries = Століття
 
 
 # Verb
@@ -80,7 +80,7 @@ admin-notes-verb-text = Відкрити Нотатки Адміністрато
 # Watchlist and message login
 admin-notes-watchlist = Список спостереження для {$player}: {$message}
 admin-notes-new-message = Ви отримали повідомлення адміністратора від {$admin}: {$message}
-admin-notes-fallback-admin-name = [System]
+admin-notes-fallback-admin-name = [Система]
 
 # Admin remarks
 admin-remarks-command-description = Відкриває сторінку нотаток адміністратора
@@ -88,4 +88,4 @@ admin-remarks-command-error = Нотатки адміністратора вим
 admin-remarks-title = Зауваження адміністратора
 
 # Misc
-system-user = [System]
+system-user = [Система]

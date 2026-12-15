@@ -185,3 +185,22 @@ crafting-menu-name-EXOXY = аварійний кисневий балон збі
 crafting-menu-name-CGREN = зелена крейда
 
 crafting-menu-name-CYELO = жовта крейда
+
+crafting-menu-name-IRS = імпровізований швидкісний зарядник .30/.45
+crafting-menu-text-IRS = Трохи більше, ніж пружинна трубка, що вміщує набої.
+
+crafting-menu-name-ASSFP = різні деталі для кузні
+crafting-menu-text-ASSFP = Невелика купка деталей для спорудження кузні з ковадлом. Містить запальник і клапани.
+
+crafting-menu-name-SINF = ізольована тканина
+crafting-menu-text-SINF = Сувій гладкої ізольованої тканини. У такому вигляді майже непридатна до використання.
+
+crafting-menu-name-FLINS = ізольовані рукавички без пальців
+crafting-menu-text-FLINS = Ізольовані рукавички, стійкі до ударів струмом, або принаймні колись такими були.
+
+crafting-menu-name-TINS = ізольовані рукавички
+crafting-menu-text-TINS = Ці рукавички захищають власника від ударів електричним струмом.
+
+construction-graph-tag-cheapinsulfabric = дешева ізольована тканина
+construction-graph-tag-plasteelfilament = пласталева нитка
+construction-graph-tag-insulthread = ізольована нитка
