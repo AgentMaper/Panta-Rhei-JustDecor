@@ -1,1 +1,1 @@
-ui-lobby-chelp-button = Допомога куратора
+ui-lobby-chelp-button = Ментор
