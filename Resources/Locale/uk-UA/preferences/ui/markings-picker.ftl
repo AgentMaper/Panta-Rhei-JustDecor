@@ -5,6 +5,11 @@ markings-remove = Видалити мітку
 markings-rank-up = Вгору
 markings-rank-down = Вниз
 markings-search = Пошук
+-markings-selection = { $selectable ->
+    [0] У вас не залишилося міток.
+    [one] Ви можете вибрати ще одну мітку.
+   *[other] Ви можете вибрати ще {$selectable} міток.
+}
 marking-points-remaining = Залишилося міток: {$points}
 marking-used = {$marking-name}
 marking-used-forced = {$marking-name} (обов'язкові)
